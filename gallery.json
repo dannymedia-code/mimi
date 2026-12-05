@@ -1,0 +1,639 @@
+{
+  "items": [
+    {
+      "id": "portrait-blue",
+      "kind": "image",
+      "src": "assets/gallery/portrait-blue.jpg",
+      "title": "A little blue-hour glow",
+      "alt": "Miracle smiles at the camera in a blue patterned blouse.",
+      "caption": "A face I could never get tired of seeing.",
+      "collection": "Her little moments"
+    },
+    {
+      "id": "braided-selfie",
+      "kind": "image",
+      "src": "assets/gallery/braided-selfie.jpg",
+      "title": "Braids and a soft smile",
+      "alt": "Close-up selfie of Miracle with long reddish braids.",
+      "caption": "Beautiful, just as you are.",
+      "collection": "Her little moments"
+    },
+    {
+      "id": "together-car",
+      "kind": "image",
+      "src": "assets/gallery/together-car.jpg",
+      "title": "A day together",
+      "alt": "Miracle and Danny pose together in front of a parked car.",
+      "caption": "One of those ordinary days that stayed with me.",
+      "collection": "Us"
+    },
+    {
+      "id": "together-evening",
+      "kind": "image",
+      "src": "assets/gallery/together-evening.jpg",
+      "title": "Dressed up, together",
+      "alt": "Miracle in a black dress and Danny in a red suit pose together outdoors.",
+      "caption": "A lovely evening, and an even lovelier person beside me.",
+      "collection": "Us"
+    },
+    {
+      "id": "pink-outfit",
+      "kind": "image",
+      "src": "assets/gallery/pink-outfit.jpg",
+      "title": "A pretty little pause",
+      "alt": "Miracle in a pink patterned blouse and black skirt looks down at her phone.",
+      "caption": "A quiet moment, caught just right.",
+      "collection": "Her little moments"
+    },
+    {
+      "id": "blue-skirt",
+      "kind": "image",
+      "src": "assets/gallery/blue-skirt.jpg",
+      "title": "A blue-day smile",
+      "alt": "Miracle smiles in a black top and bright blue skirt.",
+      "caption": "That smile brightens the whole frame.",
+      "collection": "Her little moments"
+    },
+    {
+      "id": "pink-look",
+      "kind": "image",
+      "src": "assets/gallery/pink-look.jpg",
+      "title": "A little color",
+      "alt": "Miracle poses outside in a pink blouse and black skirt.",
+      "caption": "A favorite kind of day: one with you in it.",
+      "collection": "Her little moments"
+    },
+    {
+      "id": "blue-portrait",
+      "kind": "image",
+      "src": "assets/gallery/blue-portrait.jpg",
+      "title": "A portrait with a little sparkle",
+      "alt": "Close-up portrait of Miracle in a blue patterned blouse with a playful heart filter.",
+      "caption": "Still lovely, filters or no filters.",
+      "collection": "Her little moments"
+    },
+    {
+      "id": "red-stripes",
+      "kind": "image",
+      "src": "assets/gallery/red-stripes.jpg",
+      "title": "A kiss for the camera",
+      "alt": "Miracle closes her eyes and smiles in a red-and-white striped top.",
+      "caption": "Consider this a tiny kiss through the screen.",
+      "collection": "Her little moments"
+    },
+    {
+      "id": "blue-dress",
+      "kind": "image",
+      "src": "assets/gallery/blue-dress.jpg",
+      "title": "A graceful blue moment",
+      "alt": "Miracle smiles in a long blue dress beside a parked car.",
+      "caption": "Graceful without even trying.",
+      "collection": "Her little moments"
+    },
+    {
+      "id": "original-photo-2",
+      "kind": "image",
+      "src": "assets/gallery/submitted/photo-2-6cda520723.webp",
+      "title": "A close-up, just because",
+      "alt": "Close-up selfie of Miracle in a white-and-navy top.",
+      "caption": "A familiar face I’m always happy to see.",
+      "collection": "Her little moments"
+    },
+    {
+      "id": "soft-profile",
+      "kind": "image",
+      "src": "assets/gallery/soft-profile.jpg",
+      "title": "A quiet little portrait",
+      "alt": "Miracle in a white shirt looks thoughtfully to the side in a close-up portrait.",
+      "caption": "A soft, quiet kind of lovely.",
+      "collection": "Her little moments"
+    },
+    {
+      "id": "royal-blue-dress",
+      "kind": "image",
+      "src": "assets/gallery/royal-blue-dress.jpg",
+      "title": "Royal blue",
+      "alt": "Miracle stands in a long royal-blue dress in front of a house.",
+      "caption": "You make every color look like your color.",
+      "collection": "Her little moments"
+    },
+    {
+      "id": "white-tee",
+      "kind": "image",
+      "src": "assets/gallery/white-tee.jpg",
+      "title": "A sunny little selfie",
+      "alt": "Miracle smiles in a white T-shirt in the sunlight.",
+      "caption": "A little sunshine, delivered by you.",
+      "collection": "Her little moments"
+    },
+    {
+      "id": "original-film-1",
+      "kind": "video",
+      "src": "assets/gallery/soundtracked/memory-1.mp4",
+      "title": "An orange-striped selfie",
+      "alt": "Short selfie video of Miracle smiling toward the camera in an orange striped top.",
+      "caption": "A smile that makes the moment.",
+      "collection": "Little films"
+    },
+    {
+      "id": "original-film-2",
+      "kind": "video",
+      "src": "assets/memory-2.mp4",
+      "title": "A soft little hello",
+      "alt": "Selfie video of Miracle in a white striped blouse with a small music sticker on screen.",
+      "caption": "A sweet hello, saved in motion.",
+      "collection": "Little films"
+    },
+    {
+      "id": "original-film-3",
+      "kind": "video",
+      "src": "assets/gallery/soundtracked/memory-3.mp4",
+      "title": "A pink little moment",
+      "alt": "Short selfie video of Miracle in a bright pink top, looking toward the camera.",
+      "caption": "A little moment, lovely as ever.",
+      "collection": "Little films"
+    },
+    {
+      "id": "original-film-4",
+      "kind": "video",
+      "src": "assets/memory-4.mp4",
+      "title": "A red-checkered day",
+      "alt": "Short video of Miracle wearing a red-and-white checkered outfit and dark headscarf indoors.",
+      "caption": "A little piece of your day, kept close.",
+      "collection": "Little films"
+    },
+    {
+      "id": "shared-film-2",
+      "kind": "video",
+      "src": "assets/gallery/shared-film-2.mp4",
+      "title": "A close-up kiss",
+      "alt": "Close-up selfie video of Miracle smiling and blowing a kiss toward the camera.",
+      "caption": "A kiss, sent through the screen.",
+      "collection": "Little films"
+    },
+    {
+      "id": "shared-film-4",
+      "kind": "video",
+      "src": "assets/gallery/shared-film-4.mp4",
+      "title": "A little heart-sticker hello",
+      "alt": "Selfie video of Miracle wearing a head wrap, with small heart stickers on screen.",
+      "caption": "A little hello to keep.",
+      "collection": "Little films"
+    },
+    {
+      "id": "submitted-ccee7e404cb541fc",
+      "kind": "image",
+      "src": "assets/gallery/submitted/whatsapp-image-2026-12-04-at-19-49-53-ccee7e404c.jpg",
+      "title": "A little memory - 2026-12-04 - 19.49.53",
+      "alt": "Personal photo shared for the gallery on 12/04/2026 at 19:49.",
+      "caption": "A little moment from the collection you shared.",
+      "collection": "Shared moments"
+    },
+    {
+      "id": "submitted-8ff6843db48e35ad",
+      "kind": "image",
+      "src": "assets/gallery/submitted/whatsapp-image-2026-12-04-at-19-49-54-8ff6843db4.jpg",
+      "title": "A little memory - 2026-12-04 - 19.49.54",
+      "alt": "Personal photo shared for the gallery on 12/04/2026 at 19:49.",
+      "caption": "A little moment from the collection you shared.",
+      "collection": "Shared moments"
+    },
+    {
+      "id": "submitted-c0ad56a6e363d647",
+      "kind": "image",
+      "src": "assets/gallery/submitted/whatsapp-image-2026-12-04-at-19-51-29-c0ad56a6e3.jpg",
+      "title": "A little memory - 2026-12-04 - 19.51.29",
+      "alt": "Personal photo shared for the gallery on 12/04/2026 at 19:51.",
+      "caption": "A little moment from the collection you shared.",
+      "collection": "Shared moments"
+    },
+    {
+      "id": "submitted-2017b7fc232fd6ea",
+      "kind": "image",
+      "src": "assets/gallery/submitted/whatsapp-image-2026-12-04-at-19-54-00-2017b7fc23.jpg",
+      "title": "A little memory - 2026-12-04 - 19.54.00",
+      "alt": "Personal photo shared for the gallery on 12/04/2026 at 19:54.",
+      "caption": "A little moment from the collection you shared.",
+      "collection": "Shared moments"
+    },
+    {
+      "id": "submitted-673e50dfdac5b59e",
+      "kind": "image",
+      "src": "assets/gallery/submitted/whatsapp-image-2026-12-05-at-01-24-10-673e50dfda.jpg",
+      "title": "A little memory - 2026-12-05 - 01.24.10",
+      "alt": "Personal photo shared for the gallery on 12/05/2026 at 01:24.",
+      "caption": "A little moment from the collection you shared.",
+      "collection": "Shared moments"
+    },
+    {
+      "id": "submitted-a5542544fa425130",
+      "kind": "image",
+      "src": "assets/gallery/submitted/whatsapp-image-2026-12-05-at-01-24-11-1-a5542544fa.jpg",
+      "title": "A little memory - 2026-12-05 - 01.24.11 (1)",
+      "alt": "Personal photo shared for the gallery on 12/05/2026 at 01:24.",
+      "caption": "A little moment from the collection you shared.",
+      "collection": "Shared moments"
+    },
+    {
+      "id": "submitted-c59525b27f73befb",
+      "kind": "image",
+      "src": "assets/gallery/submitted/whatsapp-image-2026-12-05-at-01-24-12-1-c59525b27f.jpg",
+      "title": "A little memory - 2026-12-05 - 01.24.12 (1)",
+      "alt": "Personal photo shared for the gallery on 12/05/2026 at 01:24.",
+      "caption": "A little moment from the collection you shared.",
+      "collection": "Shared moments"
+    },
+    {
+      "id": "submitted-5f40918cbf409ec1",
+      "kind": "image",
+      "src": "assets/gallery/submitted/whatsapp-image-2026-12-05-at-01-24-21-5f40918cbf.jpg",
+      "title": "A little memory - 2026-12-05 - 01.24.21",
+      "alt": "Personal photo shared for the gallery on 12/05/2026 at 01:24.",
+      "caption": "A little moment from the collection you shared.",
+      "collection": "Shared moments"
+    },
+    {
+      "id": "submitted-8c27c0500d8a9b00",
+      "kind": "image",
+      "src": "assets/gallery/submitted/whatsapp-image-2026-12-05-at-01-24-22-1-8c27c0500d.jpg",
+      "title": "A little memory - 2026-12-05 - 01.24.22 (1)",
+      "alt": "Personal photo shared for the gallery on 12/05/2026 at 01:24.",
+      "caption": "A little moment from the collection you shared.",
+      "collection": "Shared moments"
+    },
+    {
+      "id": "submitted-69db3c39874e2fdd",
+      "kind": "image",
+      "src": "assets/gallery/submitted/whatsapp-image-2026-12-05-at-01-24-23-69db3c3987.jpg",
+      "title": "A little memory - 2026-12-05 - 01.24.23",
+      "alt": "Personal photo shared for the gallery on 12/05/2026 at 01:24.",
+      "caption": "A little moment from the collection you shared.",
+      "collection": "Shared moments"
+    },
+    {
+      "id": "submitted-dcddb158d6f1b1c7",
+      "kind": "image",
+      "src": "assets/gallery/submitted/whatsapp-image-2026-12-05-at-01-24-29-dcddb158d6.jpg",
+      "title": "A little memory - 2026-12-05 - 01.24.29",
+      "alt": "Personal photo shared for the gallery on 12/05/2026 at 01:24.",
+      "caption": "A little moment from the collection you shared.",
+      "collection": "Shared moments"
+    },
+    {
+      "id": "submitted-082229c48e7f0923",
+      "kind": "image",
+      "src": "assets/gallery/submitted/whatsapp-image-2026-12-05-at-01-24-30-082229c48e.jpg",
+      "title": "A little memory - 2026-12-05 - 01.24.30",
+      "alt": "Personal photo shared for the gallery on 12/05/2026 at 01:24.",
+      "caption": "A little moment from the collection you shared.",
+      "collection": "Shared moments"
+    },
+    {
+      "id": "submitted-af97d58cdd11c2b6",
+      "kind": "image",
+      "src": "assets/gallery/submitted/whatsapp-image-2026-12-05-at-01-27-00-af97d58cdd.jpg",
+      "title": "A little memory - 2026-12-05 - 01.27.00",
+      "alt": "Personal photo shared for the gallery on 12/05/2026 at 01:27.",
+      "caption": "A little moment from the collection you shared.",
+      "collection": "Shared moments"
+    },
+    {
+      "id": "submitted-b0da52db56f337a1",
+      "kind": "image",
+      "src": "assets/gallery/submitted/whatsapp-image-2026-12-05-at-01-27-01-1-b0da52db56.jpg",
+      "title": "A little memory - 2026-12-05 - 01.27.01 (1)",
+      "alt": "Personal photo shared for the gallery on 12/05/2026 at 01:27.",
+      "caption": "A little moment from the collection you shared.",
+      "collection": "Shared moments"
+    },
+    {
+      "id": "submitted-5b9450b4fffd7c99",
+      "kind": "image",
+      "src": "assets/gallery/submitted/whatsapp-image-2026-12-05-at-01-27-01-5b9450b4ff.jpg",
+      "title": "A little memory - 2026-12-05 - 01.27.01",
+      "alt": "Personal photo shared for the gallery on 12/05/2026 at 01:27.",
+      "caption": "A little moment from the collection you shared.",
+      "collection": "Shared moments"
+    },
+    {
+      "id": "submitted-aa7da3e39d069de6",
+      "kind": "image",
+      "src": "assets/gallery/submitted/whatsapp-image-2026-12-05-at-01-27-03-2-aa7da3e39d.jpg",
+      "title": "A little memory - 2026-12-05 - 01.27.03 (2)",
+      "alt": "Personal photo shared for the gallery on 12/05/2026 at 01:27.",
+      "caption": "A little moment from the collection you shared.",
+      "collection": "Shared moments"
+    },
+    {
+      "id": "submitted-172bdd034df7e88d",
+      "kind": "image",
+      "src": "assets/gallery/submitted/whatsapp-image-2026-12-05-at-01-27-04-172bdd034d.jpg",
+      "title": "A little memory - 2026-12-05 - 01.27.04",
+      "alt": "Personal photo shared for the gallery on 12/05/2026 at 01:27.",
+      "caption": "A little moment from the collection you shared.",
+      "collection": "Shared moments"
+    },
+    {
+      "id": "submitted-fb6f0231711b36fe",
+      "kind": "image",
+      "src": "assets/gallery/submitted/whatsapp-image-2026-12-05-at-01-27-05-1-fb6f023171.jpg",
+      "title": "A little memory - 2026-12-05 - 01.27.05 (1)",
+      "alt": "Personal photo shared for the gallery on 12/05/2026 at 01:27.",
+      "caption": "A little moment from the collection you shared.",
+      "collection": "Shared moments"
+    },
+    {
+      "id": "submitted-691583a56c6fe400",
+      "kind": "image",
+      "src": "assets/gallery/submitted/whatsapp-image-2026-12-05-at-01-27-06-2-691583a56c.jpg",
+      "title": "A little memory - 2026-12-05 - 01.27.06 (2)",
+      "alt": "Personal photo shared for the gallery on 12/05/2026 at 01:27.",
+      "caption": "A little moment from the collection you shared.",
+      "collection": "Shared moments"
+    },
+    {
+      "id": "submitted-f39e91fec5701502",
+      "kind": "image",
+      "src": "assets/gallery/submitted/whatsapp-image-2026-12-05-at-01-27-06-f39e91fec5.jpg",
+      "title": "A little memory - 2026-12-05 - 01.27.06",
+      "alt": "Personal photo shared for the gallery on 12/05/2026 at 01:27.",
+      "caption": "A little moment from the collection you shared.",
+      "collection": "Shared moments"
+    },
+    {
+      "id": "submitted-1466a5432320d3ea",
+      "kind": "image",
+      "src": "assets/gallery/submitted/whatsapp-image-2026-12-05-at-01-27-07-1-1466a54323.jpg",
+      "title": "A little memory - 2026-12-05 - 01.27.07 (1)",
+      "alt": "Personal photo shared for the gallery on 12/05/2026 at 01:27.",
+      "caption": "A little moment from the collection you shared.",
+      "collection": "Shared moments"
+    },
+    {
+      "id": "submitted-21a33808d99efde3",
+      "kind": "image",
+      "src": "assets/gallery/submitted/whatsapp-image-2026-12-05-at-01-27-07-2-21a33808d9.jpg",
+      "title": "A little memory - 2026-12-05 - 01.27.07 (2)",
+      "alt": "Personal photo shared for the gallery on 12/05/2026 at 01:27.",
+      "caption": "A little moment from the collection you shared.",
+      "collection": "Shared moments"
+    },
+    {
+      "id": "submitted-0376d3230c2a64b5",
+      "kind": "image",
+      "src": "assets/gallery/submitted/whatsapp-image-2026-12-05-at-01-27-07-0376d3230c.jpg",
+      "title": "A little memory - 2026-12-05 - 01.27.07",
+      "alt": "Personal photo shared for the gallery on 12/05/2026 at 01:27.",
+      "caption": "A little moment from the collection you shared.",
+      "collection": "Shared moments"
+    },
+    {
+      "id": "submitted-b0d09a0258324fb4",
+      "kind": "image",
+      "src": "assets/gallery/submitted/whatsapp-image-2026-12-05-at-01-27-08-b0d09a0258.jpg",
+      "title": "A little memory - 2026-12-05 - 01.27.08",
+      "alt": "Personal photo shared for the gallery on 12/05/2026 at 01:27.",
+      "caption": "A little moment from the collection you shared.",
+      "collection": "Shared moments"
+    },
+    {
+      "id": "submitted-a4f131cb68997d9b",
+      "kind": "video",
+      "src": "assets/gallery/soundtracked/whatsapp-video-2026-12-04-at-19-51-14-a4f131cb68.mp4",
+      "title": "A little film - 2026-12-04 - 19.51.14",
+      "alt": "Personal video shared for the gallery on 12/04/2026 at 19:51; its embedded audio is available when played.",
+      "caption": "A little film from the moments you shared.",
+      "collection": "Little films"
+    },
+    {
+      "id": "submitted-65dbcff15bea5209",
+      "kind": "video",
+      "src": "assets/gallery/soundtracked/whatsapp-video-2026-12-04-at-19-51-20-65dbcff15b.mp4",
+      "title": "A little film - 2026-12-04 - 19.51.20",
+      "alt": "Personal video shared for the gallery on 12/04/2026 at 19:51; its embedded audio is available when played.",
+      "caption": "A little film from the moments you shared.",
+      "collection": "Little films"
+    },
+    {
+      "id": "submitted-28c4de5ff613c0e1",
+      "kind": "video",
+      "src": "assets/gallery/submitted/whatsapp-video-2026-12-04-at-19-54-00-28c4de5ff6.mp4",
+      "title": "A little film - 2026-12-04 - 19.54.00",
+      "alt": "Personal video shared for the gallery on 12/04/2026 at 19:54; its embedded audio is available when played.",
+      "caption": "A little film from the moments you shared.",
+      "collection": "Little films"
+    },
+    {
+      "id": "submitted-9dd3f5bbaf93debe",
+      "kind": "video",
+      "src": "assets/gallery/soundtracked/whatsapp-video-2026-12-04-at-19-54-01-9dd3f5bbaf.mp4",
+      "title": "A little film - 2026-12-04 - 19.54.01",
+      "alt": "Personal video shared for the gallery on 12/04/2026 at 19:54; its embedded audio is available when played.",
+      "caption": "A little film from the moments you shared.",
+      "collection": "Little films"
+    },
+    {
+      "id": "submitted-53937579fe0c03c4",
+      "kind": "video",
+      "src": "assets/gallery/submitted/whatsapp-video-2026-12-04-at-19-54-02-1-53937579fe.mp4",
+      "title": "A little film - 2026-12-04 - 19.54.02 (1)",
+      "alt": "Personal video shared for the gallery on 12/04/2026 at 19:54; its embedded audio is available when played.",
+      "caption": "A little film from the moments you shared.",
+      "collection": "Little films"
+    },
+    {
+      "id": "submitted-e8d2e73b83591c53",
+      "kind": "video",
+      "src": "assets/gallery/submitted/whatsapp-video-2026-12-04-at-19-54-02-e8d2e73b83.mp4",
+      "title": "A little film - 2026-12-04 - 19.54.02",
+      "alt": "Personal video shared for the gallery on 12/04/2026 at 19:54; its embedded audio is available when played.",
+      "caption": "A little film from the moments you shared.",
+      "collection": "Little films"
+    },
+    {
+      "id": "submitted-70a7e3578f97b26b",
+      "kind": "video",
+      "src": "assets/gallery/soundtracked/whatsapp-video-2026-12-04-at-19-54-03-70a7e3578f.mp4",
+      "title": "A little film - 2026-12-04 - 19.54.03",
+      "alt": "Personal video shared for the gallery on 12/04/2026 at 19:54; its embedded audio is available when played.",
+      "caption": "A little film from the moments you shared.",
+      "collection": "Little films"
+    },
+    {
+      "id": "submitted-0773d2ab59c61e76",
+      "kind": "video",
+      "src": "assets/gallery/submitted/whatsapp-video-2026-12-04-at-19-54-04-0773d2ab59.mp4",
+      "title": "A little film - 2026-12-04 - 19.54.04",
+      "alt": "Personal video shared for the gallery on 12/04/2026 at 19:54; its embedded audio is available when played.",
+      "caption": "A little film from the moments you shared.",
+      "collection": "Little films"
+    },
+    {
+      "id": "submitted-75f85ac56ce2e36d",
+      "kind": "video",
+      "src": "assets/gallery/soundtracked/whatsapp-video-2026-12-04-at-19-54-05-75f85ac56c.mp4",
+      "title": "A little film - 2026-12-04 - 19.54.05",
+      "alt": "Personal video shared for the gallery on 12/04/2026 at 19:54; its embedded audio is available when played.",
+      "caption": "A little film from the moments you shared.",
+      "collection": "Little films"
+    },
+    {
+      "id": "submitted-05dc3e525cc1515e",
+      "kind": "video",
+      "src": "assets/gallery/soundtracked/whatsapp-video-2026-12-04-at-19-54-07-1-05dc3e525c.mp4",
+      "title": "A little film - 2026-12-04 - 19.54.07 (1)",
+      "alt": "Personal video shared for the gallery on 12/04/2026 at 19:54; its embedded audio is available when played.",
+      "caption": "A little film from the moments you shared.",
+      "collection": "Little films"
+    },
+    {
+      "id": "submitted-aa7ce37304ae6a07",
+      "kind": "video",
+      "src": "assets/gallery/submitted/whatsapp-video-2026-12-05-at-00-44-38-aa7ce37304.mp4",
+      "title": "A little film - 2026-12-05 - 00.44.38",
+      "alt": "Personal video shared for the gallery on 12/05/2026 at 00:44; its embedded audio is available when played.",
+      "caption": "A little film from the moments you shared.",
+      "collection": "Little films"
+    },
+    {
+      "id": "submitted-4bd34340adcc24a5",
+      "kind": "video",
+      "src": "assets/gallery/soundtracked/whatsapp-video-2026-12-05-at-01-24-29-4bd34340ad.mp4",
+      "title": "A little film - 2026-12-05 - 01.24.29",
+      "alt": "Personal video shared for the gallery on 12/05/2026 at 01:24; its embedded audio is available when played.",
+      "caption": "A little film from the moments you shared.",
+      "collection": "Little films"
+    },
+    {
+      "id": "submitted-6ec8225c63309135",
+      "kind": "video",
+      "src": "assets/gallery/submitted/whatsapp-video-2026-12-05-at-01-26-59-6ec8225c63.mp4",
+      "title": "A little film - 2026-12-05 - 01.26.59",
+      "alt": "Personal video shared for the gallery on 12/05/2026 at 01:26; its embedded audio is available when played.",
+      "caption": "A little film from the moments you shared.",
+      "collection": "Little films"
+    },
+    {
+      "id": "submitted-39b5e094a1db6b30",
+      "kind": "image",
+      "src": "assets/gallery/submitted/photo-1-39b5e094a1.webp",
+      "title": "A little memory - photo-1",
+      "alt": "Personal photo shared for the gallery (photo-1).",
+      "caption": "A little moment from the collection you shared.",
+      "collection": "Shared moments"
+    },
+    {
+      "id": "submitted-2ce213bbb87cb20b",
+      "kind": "image",
+      "src": "assets/gallery/submitted/photo-3-2ce213bbb8.webp",
+      "title": "A little memory - photo-3",
+      "alt": "Personal photo shared for the gallery (photo-3).",
+      "caption": "A little moment from the collection you shared.",
+      "collection": "Shared moments"
+    },
+    {
+      "id": "submitted-10a5855ffd812278",
+      "kind": "image",
+      "src": "assets/gallery/submitted/photo-4-10a5855ffd.webp",
+      "title": "A little memory - photo-4",
+      "alt": "Personal photo shared for the gallery (photo-4).",
+      "caption": "A little moment from the collection you shared.",
+      "collection": "Shared moments"
+    },
+    {
+      "id": "submitted-63994bffe5593ae3",
+      "kind": "image",
+      "src": "assets/gallery/submitted/1622098206140-63994bffe5.jpg",
+      "title": "A little memory - 1622098206140",
+      "alt": "Personal photo shared for the gallery (1622098206140).",
+      "caption": "A little moment from the collection you shared.",
+      "collection": "Shared moments"
+    },
+    {
+      "id": "submitted-134c00eef9045de8",
+      "kind": "image",
+      "src": "assets/gallery/submitted/1622098245279-134c00eef9.jpg",
+      "title": "A little memory - 1622098245279",
+      "alt": "Personal photo shared for the gallery (1622098245279).",
+      "caption": "A little moment from the collection you shared.",
+      "collection": "Shared moments"
+    },
+    {
+      "id": "submitted-2aee8adbfa04c507",
+      "kind": "image",
+      "src": "assets/gallery/submitted/1623591188283-2aee8adbfa.jpg",
+      "title": "A little memory - 1623591188283",
+      "alt": "Personal photo shared for the gallery (1623591188283).",
+      "caption": "A little moment from the collection you shared.",
+      "collection": "Shared moments"
+    },
+    {
+      "id": "submitted-a83470bffe4a8f1c",
+      "kind": "image",
+      "src": "assets/gallery/submitted/1623595537154-a83470bffe.jpg",
+      "title": "A little memory - 1623595537154",
+      "alt": "Personal photo shared for the gallery (1623595537154).",
+      "caption": "A little moment from the collection you shared.",
+      "collection": "Shared moments"
+    },
+    {
+      "id": "submitted-138c87e349f61882",
+      "kind": "image",
+      "src": "assets/gallery/submitted/1627150304434-138c87e349.jpg",
+      "title": "A little memory - 1627150304434",
+      "alt": "Personal photo shared for the gallery (1627150304434).",
+      "caption": "A little moment from the collection you shared.",
+      "collection": "Shared moments"
+    },
+    {
+      "id": "submitted-06edaef5bc6fd07c",
+      "kind": "image",
+      "src": "assets/gallery/submitted/22706-06edaef5bc.jpg",
+      "title": "A little memory - 22706",
+      "alt": "Personal photo shared for the gallery (22706).",
+      "caption": "A little moment from the collection you shared.",
+      "collection": "Shared moments"
+    },
+    {
+      "id": "submitted-6e908fc353d8d0c5",
+      "kind": "image",
+      "src": "assets/gallery/submitted/25510-6e908fc353.jpg",
+      "title": "A little memory - 25510",
+      "alt": "Personal photo shared for the gallery (25510).",
+      "caption": "A little moment from the collection you shared.",
+      "collection": "Shared moments"
+    },
+    {
+      "id": "submitted-36a1a09e3496ad8f",
+      "kind": "image",
+      "src": "assets/gallery/submitted/img-20220526-151945-36a1a09e34.jpg",
+      "title": "A little memory - IMG_20220526_151945",
+      "alt": "Personal photo shared for the gallery (IMG_20220526_151945).",
+      "caption": "A little moment from the collection you shared.",
+      "collection": "Shared moments"
+    },
+    {
+      "id": "submitted-2fad3681bdd76622",
+      "kind": "image",
+      "src": "assets/gallery/submitted/img-20220526-152834-2fad3681bd.jpg",
+      "title": "A little memory - IMG_20220526_152834",
+      "alt": "Personal photo shared for the gallery (IMG_20220526_152834).",
+      "caption": "A little moment from the collection you shared.",
+      "collection": "Shared moments"
+    }
+  ],
+  "notes": [
+    {
+      "id": "note-1",
+      "text": "If I could keep one little thing from today, it would be the thought of you smiling."
+    },
+    {
+      "id": "note-2",
+      "text": "You never have to be anything other than yourself to be someone I adore."
+    },
+    {
+      "id": "note-3",
+      "text": "I hope your day is as kind to you as your presence is to the people around you."
+    }
+  ]
+}
